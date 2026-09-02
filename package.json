@@ -1,14 +1,26 @@
 {
   "name": "react-auth",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Production cross-platform authentication SDK for AWS Cognito (React Web + Expo)",
+  "private": true,
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "pnpm -r --workspace-concurrency=1 run build",
+    "typecheck": "pnpm -r run typecheck",
+    "test": "pnpm -r run test",
+    "clean": "pnpm -r run clean"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "cognito",
+    "authentication",
+    "oauth",
+    "oidc",
+    "react",
+    "expo",
+    "react-native"
+  ],
+  "license": "MIT",
+  "type": "module",
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
@@ -16,6 +28,5 @@
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@11.24.0",
-  "type": "module"
+  "packageManager": "pnpm@11.24.0"
 }
